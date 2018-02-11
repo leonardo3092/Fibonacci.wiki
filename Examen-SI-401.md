@@ -145,7 +145,35 @@ ingresa un numero
 120
 
 TEMA 3 ARREGLOS
+Un arreglo es un tipo de datos que contiene varios elementos de un mismo tipo.
 
-UNIDIMENSIONAL
+Cada elemento tiene asociado un índice, y puede ser tratado como si fuera una variable. La cantidad de elementos que tiene un arreglo es fija, y no puede cambiar durante la ejecución del programa.
 
+MUNIDIMENSIONAL
 
+CONCEPTO
+Un arreglo multidimensional es un arreglo cuyos elementos tienen más de un índice.
+
+El caso más simple son los arreglos bidimensionales, que tienen dos índices, y son útiles para representar datos con formato tabular, como tablas y matrices.
+
+Cidigo
+public class PruebaApp {
+ 
+    public static void main(String[] args) {
+ 
+        //Definimos un array de 3 filas x 5 columnas
+        int array[][]={{1,2,3,4,5},{6,7,8,9,10},{11,12,13,14,15}};
+ 
+        //Recorremos la primera columna de todas las filas
+        for(int i=0;i<array.length;i++){
+            System.out.println(array[i][0]);
+        }
+ 
+        //Recorremos todas las columnas de la segunda fila
+        for(int i=0;i<array[0].length;i++){
+            System.out.println(array[1][i]);
+        }
+ 
+    }
+ 
+}
